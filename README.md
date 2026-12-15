@@ -1,4 +1,4 @@
-﻿# AWS Automated Patch Management
+# AWS Automated Patch Management
 
 An AWS infrastructure project demonstrating operating system patch management using Amazon EC2 and AWS Systems Manager Patch Manager.
 
@@ -125,5 +125,5 @@ All temporary resources will be removed after implementation, evidence collectio
 - [x] Patch scanning
 - [x] Patch installation execution
 - [x] Final compliance verification
-- [ ] GitHub publication
+- [x] GitHub publication
 - [ ] AWS resource cleanup
