@@ -1,0 +1,9 @@
+﻿{
+    "InstanceId": "REDACTED",
+    "Operation": "Scan",
+    "MissingPatches": 0,
+    "FailedPatches": 0,
+    "InstalledPatches": 75,
+    "InstalledOtherPatches": 420,
+    "InstalledPendingReboot": 0
+}

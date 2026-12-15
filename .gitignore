@@ -1,0 +1,22 @@
+# AWS credentials and local configuration
+.aws/
+.env
+.env.*
+*.pem
+*.key
+
+# Terraform files
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+*.tfvars.json
+crash.log
+
+# Local logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

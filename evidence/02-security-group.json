@@ -1,0 +1,10 @@
+﻿{
+    "GroupName": "aws-patch-management-sg",
+    "InboundRules": [],
+    "OutboundRules": [
+        {
+            "IpProtocol": "-1",
+            "Description": "Outbound connectivity permitted"
+        }
+    ]
+}

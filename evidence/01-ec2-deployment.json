@@ -1,0 +1,7 @@
+﻿{
+    "InstanceId": "REDACTED",
+    "InstanceType": "t3.micro",
+    "State": "running",
+    "PrivateIpAddress": "REDACTED",
+    "IamInstanceProfile": "AWS-Automated-Patch-Management-Profile"
+}
