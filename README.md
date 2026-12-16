@@ -81,23 +81,25 @@ See [Architecture Documentation](docs/architecture.md).
 
 ```text
 aws-automated-patch-management/
-├── README.md
-├── .gitignore
-├── docs/
-│   └── architecture.md
-├── evidence/
-│   ├── 01-ec2-deployment.json
-│   ├── 02-security-group.json
-│   ├── 03-ssm-registration.json
-│   ├── 04-patch-installation.json
-│   └── 05-final-patch-compliance.json
-├── reports/
-│   ├── section-01/
-│   ├── section-02/
-│   ├── section-03/
-│   └── section-04/
-└── scripts/
-    └── ec2-trust-policy.json
+|-- README.md
+|-- .gitignore
+|-- docs/
+|   `-- architecture.md
+|-- evidence/
+|   |-- 01-ec2-deployment.json
+|   |-- 02-security-group.json
+|   |-- 03-ssm-registration.json
+|   |-- 04-patch-installation.json
+|   `-- 05-final-patch-compliance.json
+|-- reports/
+|   |-- section-01/
+|   |-- section-02/
+|   |-- section-03/
+|   |-- section-04/
+|   `-- section-05/
+|       `-- aws-cleanup-report.md
+`-- scripts/
+    `-- ec2-trust-policy.json
 ```
 
 ## Security Considerations
@@ -114,7 +116,7 @@ This project uses a small EC2 instance and avoids NAT Gateway deployment.
 
 EC2 compute, EBS storage and public IPv4 usage may incur charges while resources are active.
 
-All temporary resources will be removed after implementation, evidence collection and GitHub publication.
+All temporary project resources were removed after implementation, evidence collection and GitHub publication.
 
 ## Project Status
 
@@ -126,4 +128,4 @@ All temporary resources will be removed after implementation, evidence collectio
 - [x] Patch installation execution
 - [x] Final compliance verification
 - [x] GitHub publication
-- [ ] AWS resource cleanup
+- [x] AWS resource cleanup
